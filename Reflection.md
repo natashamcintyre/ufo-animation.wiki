@@ -1,3 +1,3 @@
-Reflection after working on this project intermittently for just over a week:
+## Reflection after working on this project intermittently for just over a week:
 
-I have got totally carried away! Really enjoyed using creativity and imagination to build my animation. This is not a good example of "keeping things simple" 😂  but I have really enjoyed combining the creativity with the mathematics behind ellipses etc to try to get the lights to track the underneath of the ufo as it tilts.
+I have got totally carried away! I have really enjoyed using creativity and imagination to build my animation. This is not a good example of "keeping things simple" 😂   but it was good fun to use my mathematics to plot the height of the ufo as it "feathers" and to try to get the lights to track the underneath of the ufo as it tilts. A good reminder of ellipses, exponentials, quadratics etc! Not fully happy with 2 of the lights.
